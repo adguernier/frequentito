@@ -1,0 +1,24 @@
+supabase/config.toml
+  s_6d51a23296fa39::t_f90245a7fc9efc 76-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.9",
+  "base_commit_sha": "c9bbc79432e0c34dd9fd8bfe055004fe48353a86",
+  "prompts": {},
+  "humans": {
+    "h_0375b700559851": {
+      "author": "adri1 <adguernier@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_6d51a23296fa39": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "489a6733-d49f-4d51-bf59-a31706109abc",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "adri1 <adguernier@gmail.com>"
+    }
+  }
+}
