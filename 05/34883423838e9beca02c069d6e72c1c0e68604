@@ -1,0 +1,27 @@
+package.json
+  s_cb194607982821::t_80ad2aa88bc207 6
+  s_cb194607982821::t_2053251c8fef56 69
+package-lock.json
+  s_cb194607982821::t_d8f0a3f9ceb02a 65,641-647,9411-9428
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.9",
+  "base_commit_sha": "0534883423838e9beca02c069d6e72c1c0e68604",
+  "prompts": {},
+  "humans": {
+    "h_0375b700559851": {
+      "author": "adri1 <adguernier@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_cb194607982821": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a6d7a2bd-4644-4472-9255-cd697fae6cb5",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "adri1 <adguernier@gmail.com>"
+    }
+  }
+}
