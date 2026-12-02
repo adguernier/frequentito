@@ -1,0 +1,21 @@
+playwright.config.ts
+  s_f850aa6be2ad99::t_f163fff455b612 41-46
+.github/workflows/playwright.yml
+  s_f850aa6be2ad99::t_4cf42b01ceedde 10-12,16,21,24,32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cf08669a64c324a0d82bc2471bc8cc02ffd2366a",
+  "prompts": {},
+  "sessions": {
+    "s_f850aa6be2ad99": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dff8e9f6-210b-4e09-ae5e-8fd1dc3606b2",
+        "model": "claude-opus-5"
+      },
+      "human_author": "adri1 <adguernier@gmail.com>"
+    }
+  }
+}
