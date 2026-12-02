@@ -44,3 +44,9 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# spec kit (local only)
+/.specify/
+/specs/
+/.github/prompts/
+/.github/copilot-instructions.md
