@@ -22,11 +22,6 @@ jobs:
     - name: Install dependencies
       run: npm ci
 
-    - name: Setup Supabase CLI
-      uses: supabase/setup-cli@v1
-      with:
-        version: latest
-
     - name: Run Playwright tests
       run: npx playwright test
 
