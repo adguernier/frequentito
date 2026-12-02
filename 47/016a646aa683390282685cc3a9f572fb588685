@@ -1,0 +1,37 @@
+supabase/templates/recovery.html
+  s_4ba52ee866c739::t_dda4f03967cbc6 1-9
+supabase/config.toml
+  s_4ba52ee866c739::t_b7c59da5de4aa0 61-67
+app/auth/confirm/route.ts
+  s_f850aa6be2ad99::t_3505ab85870a53 1-10,17-33
+  s_f850aa6be2ad99::t_7d49207116cbbf 11-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "47016a646aa683390282685cc3a9f572fb588685",
+  "prompts": {},
+  "humans": {
+    "h_0375b700559851": {
+      "author": "adri1 <adguernier@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_4ba52ee866c739": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ca190cad-e8dc-4963-b9ad-f1a3e10fa308",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": null
+    },
+    "s_f850aa6be2ad99": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dff8e9f6-210b-4e09-ae5e-8fd1dc3606b2",
+        "model": "claude-opus-5"
+      },
+      "human_author": "adri1 <adguernier@gmail.com>"
+    }
+  }
+}
