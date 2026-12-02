@@ -38,13 +38,17 @@ jobs:
         restore-keys: |
           playwright-${{ runner.os }}-
     
+    # This job needs a Docker daemon for `supabase start`, so it cannot run inside the
+    # Playwright image the way the Storybook job does, and has to download the browser.
+    # Capped so a stalled CDN fails fast instead of burning the 60 minute job timeout.
     - name: Install Playwright Browsers
       if: steps.playwright-cache.outputs.cache-hit != 'true'
-      run: npx playwright install --with-deps
-    
+      timeout-minutes: 10
+      run: npx playwright install --with-deps chromium
+
     - name: Install Playwright system dependencies
       if: steps.playwright-cache.outputs.cache-hit == 'true'
-      run: npx playwright install-deps
+      run: npx playwright install-deps chromium
     
     - name: Run Playwright tests
       run: npx playwright test
