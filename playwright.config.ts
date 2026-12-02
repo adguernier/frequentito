@@ -38,7 +38,12 @@ export default defineConfig({
   projects: [
     {
       name: "chromium",
-      use: { ...devices["Desktop Chrome"] },
+      use: {
+        ...devices["Desktop Chrome"],
+        // CI uses the runner's preinstalled Chrome: the Playwright CDN that serves the
+        // bundled Chromium is unreachable from GitHub runners. Local runs are unchanged.
+        ...(process.env.CI ? { channel: "chrome" as const } : {}),
+      },
     },
 
     /* Test against mobile viewports. */
