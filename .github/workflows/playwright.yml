@@ -7,47 +7,24 @@ on:
 jobs:
   test:
     timeout-minutes: 60
-    runs-on: ubuntu-latest
+    # This job needs a Docker daemon for `supabase start`, so it runs on the host rather
+    # than in the Playwright image. It uses the runner's preinstalled Chrome, so there is
+    # no browser to download or cache. See the chromium project in playwright.config.ts.
+    runs-on: ubuntu-24.04
     steps:
     - uses: actions/checkout@v4
-    
+
     - uses: actions/setup-node@v4
       with:
         node-version: lts/*
         cache: npm
-    
+
     - name: Install dependencies
       run: npm ci
-    
-    - name: Setup Supabase CLI
-      uses: supabase/setup-cli@v1
-      with:
-        version: latest
-    
-    - name: Get Playwright version
-      id: playwright-version
-      run: echo "version=$(npm ls @playwright/test --depth=0 --json | jq -r '.dependencies["@playwright/test"].version')" >> $GITHUB_OUTPUT
-    
-    - name: Cache Playwright browsers
-      uses: actions/cache@v4
-      id: playwright-cache
-      with:
-        path: ~/.cache/ms-playwright
-        key: playwright-${{ runner.os }}-${{ steps.playwright-version.outputs.version }}
-        restore-keys: |
-          playwright-${{ runner.os }}-
-    
-    - name: Install Playwright Browsers
-      if: steps.playwright-cache.outputs.cache-hit != 'true'
-      run: npx playwright install --with-deps
-    
-    - name: Install Playwright system dependencies
-      if: steps.playwright-cache.outputs.cache-hit == 'true'
-      run: npx playwright install-deps
-    
+
     - name: Run Playwright tests
       run: npx playwright test
-    
+
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:
