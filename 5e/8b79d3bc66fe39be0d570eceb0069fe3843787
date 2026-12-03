@@ -1,0 +1,21 @@
+.github/workflows/playwright.yml
+  s_f850aa6be2ad99::t_4cd2bd069ae418 41-43,46-48,51
+.github/workflows/storybook.yml
+  s_f850aa6be2ad99::t_80607202e08a78 11-16,19,24,30,37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5e8b79d3bc66fe39be0d570eceb0069fe3843787",
+  "prompts": {},
+  "sessions": {
+    "s_f850aa6be2ad99": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dff8e9f6-210b-4e09-ae5e-8fd1dc3606b2",
+        "model": "claude-opus-5"
+      },
+      "human_author": "adri1 <adguernier@gmail.com>"
+    }
+  }
+}

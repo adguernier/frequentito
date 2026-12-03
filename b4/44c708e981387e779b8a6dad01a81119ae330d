@@ -1,0 +1,19 @@
+.gitignore
+  s_f850aa6be2ad99::t_d01849ea4e28c3 47-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b444c708e981387e779b8a6dad01a81119ae330d",
+  "prompts": {},
+  "sessions": {
+    "s_f850aa6be2ad99": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dff8e9f6-210b-4e09-ae5e-8fd1dc3606b2",
+        "model": "claude-opus-5"
+      },
+      "human_author": "adri1 <adguernier@gmail.com>"
+    }
+  }
+}
